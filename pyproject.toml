@@ -35,7 +35,7 @@ requires-python = ">=3.10"
 dependencies = [
     "numpy",
     "pandas",
-    "xmipy",
+    "xmipy @ git+https://github.com/HydroModPy/xmipy.git@hydromodpy",
 ]
 
 [project.optional-dependencies]

@@ -1,5 +1,7 @@
 # modflowapi
 
+> **Maintained fork of [MODFLOW-ORG/modflowapi](https://github.com/MODFLOW-ORG/modflowapi) (CC0) within the [HydroModPy](https://github.com/HydroModPy) ecosystem.** Original authors credited upstream; this fork tracks `develop` and carries HydroModPy-specific changes on the `hydromodpy` branch.
+
 [![CI](https://github.com/MODFLOW-ORG/modflowapi/actions/workflows/ci.yml/badge.svg)](https://github.com/MODFLOW-ORG/modflowapi/actions/workflows/ci.yml)
 [![GitHub contributors](https://img.shields.io/github/contributors/MODFLOW-ORG/modflowapi)](https://img.shields.io/github/contributors/MODFLOW-ORG/modflowapi)
 [![GitHub tag](https://img.shields.io/github/tag/MODFLOW-ORG/modflowapi.svg)](https://github.com/MODFLOW-ORG/modflowapi/tags/latest)
